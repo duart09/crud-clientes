@@ -1,0 +1,59 @@
+.container{
+    background-color: rgba(155, 194, 196, 0.867);
+    align-items: center;
+    padding: 50px;
+}
+
+.col-12{
+    background-color: rgba(112, 164, 167, 0.867);
+    border-radius: 20px;
+    text-align: center;
+    justify-content: center;
+    padding: 5px;
+}
+
+.titulo{
+    font-family:'Times New Roman', Times, serif;
+    font-size: 50px;
+    font-weight: lighter;
+    text-align: center;
+    color: rgba(4, 33, 34, 0.867);
+}
+
+.subtitulo{
+    font-family:'Times New Roman', Times, serif;
+    font-size: 25px;
+    font-weight: lighter;
+    text-align: center;
+    color: rgba(14, 64, 66, 0.867);
+}
+
+.input{
+    background-color: rgba(184, 213, 214, 0.867);
+    color: rgba(60, 105, 107, 0.867);
+    padding: 9px;
+    border-radius:20px;
+    border-color: rgba(14, 64, 66, 0.867);
+    border-width: 1px;
+    outline: 0;
+    text-align: center;
+    justify-content: center;
+
+    &:hover{
+        background-color: rgba(60, 105, 107, 0.867);
+        cursor: pointer;
+    }
+
+    &:active{
+        background-color: rgba(18, 52, 54, 0.867);
+        cursor: pointer;
+    }
+
+}
+input:hover::placeholder{
+    color: rgba(1, 22, 22, 0.867);
+}
+
+input::placeholder{
+        color: rgba(24, 77, 80, 0.867);
+    }
